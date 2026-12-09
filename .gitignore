@@ -1,0 +1,17 @@
+# PSP build outputs
+*.o
+*.elf
+*.prx
+EBOOT.PBP
+PARAM.SFO
+*.map
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
